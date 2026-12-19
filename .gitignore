@@ -1,0 +1,5 @@
+# Local credentials, account lists, and cookies
+config/
+cookies/
+accounts.conf
+.DS_Store

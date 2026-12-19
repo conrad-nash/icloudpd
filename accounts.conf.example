@@ -1,0 +1,4 @@
+# Format: name|apple_id|target_dir|cookie_dir|screenshot_dir
+# Lines starting with # are ignored.
+User1|user1@example.com|/data/User1|/cookies/User1|/screenshots/User1
+User2|user2@example.com|/data/User2|/cookies/User2|/screenshots/User2
